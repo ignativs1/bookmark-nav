@@ -1,0 +1,4 @@
+PyMySQL
+requests
+beautifulsoup4
+ftfy

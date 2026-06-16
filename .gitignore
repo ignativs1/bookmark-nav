@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+.env
+.venv/
+venv/
+node_modules/
+npm-debug.log*
+
+nav_app/uploads/
+converted_exam/
+*.linkcheck.results.json
+*.duplicates.txt
+*.invalid-browser-retest.txt
+*.invalid-removed.txt
+*.organized*.html
+taobao_links.csv
+
+# Local bookmark exports can contain private browsing data.
+bookmarks_*.html
